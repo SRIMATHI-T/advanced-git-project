@@ -1,1 +1,3 @@
-"Conflict file modified by development branch" 
+Conflict resolved:
+Development change
+Feature change
